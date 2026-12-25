@@ -2,7 +2,7 @@
 
 # Hey, I'm Isaac Olatunji 👋🏾
 
-### Business Intelligence Analyst | Power BI · SQL · Data Engineering · Business Storytelling
+### Business Intelligence Analyst | Power BI · SQL · Python · Data Engineering · Business Storytelling
 
 I enjoy transforming raw business data into actionable insights that support smarter decision-making.
 
